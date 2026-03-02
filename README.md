@@ -23,5 +23,5 @@ A final-year BS Information Technology student passionate about frontend develop
 
 ## 📫 Contact Me
 
-- [LinkedIn](https://www.linkedin.com/in/rehman-nisar)  
-- Email: rehman.nisar.dev@gmail.com
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rehman-nisar)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rehman.nisar.dev@gmail.com)
