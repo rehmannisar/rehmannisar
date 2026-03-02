@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi, I'm Rehman Nisar 👋
 
-<!--
-**rehmannisar/rehmannisar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+A final-year BS Information Technology student passionate about frontend development and exploring new programming languages.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠 Skills
+
+- **Frontend:** HTML, CSS, JavaScript  
+- **Tools & Platforms:** VS Code, Git, GitHub, Chrome DevTools, WordPress  
+- **Programming Languages:** Python, C++
+
+---
+
+## 🌱 Currently Learning
+
+- Advanced JavaScript (ES6+) & DOM manipulation  
+- Responsive Web Design (CSS Flexbox & Grid)  
+- Frontend Frameworks: React  
+- Exploring other programming languages and concepts
+
+---
+
+## 📫 Contact Me
+
+- [LinkedIn](https://www.linkedin.com/in/rehman-nisar)  
+- Email: rehman.nisar.dev@gmail.com
